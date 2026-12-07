@@ -1,6 +1,6 @@
 {
   "name": "dsh-software-dev-team",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "软件开发团队智能体预设 + 自带技能包：七角色团队（交付总监·齐活林 / 产品·许清楚 / 架构·高见远 / UI·UX·陆有型 / 前端·程见页 / 工程·寇豆码 / QA·严过关）的 DSH agent preset 和自包含 SKILL。Software-dev-team agent preset with a self-contained bundled skill for DeepSeek Harness.",
   "type": "module",
   "main": "lib/index.js",
